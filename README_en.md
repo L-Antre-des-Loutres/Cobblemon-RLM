@@ -13,7 +13,7 @@
     <br/>
     <a href="https://antredesloutres.fr/pokemon/wiki/pokedex/"><strong>Explore the Pokédex »</strong></a>
     <br/><br/>
-    <a href="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki">Wiki</a> |
+    <a href="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Home-(EN)">Wiki</a> |
     <a href="https://modrinth.com/project/cobblemon-rlm">Download</a> |
     <a href="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/issues/new">Report a bug</a> |
     <a href="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/issues">Request a feature</a>
@@ -45,7 +45,7 @@ Created by **Antre des Loutres**, **Cobblemon RLM** expands [Cobblemon](https://
 
 ## The wiki
 
-The RLM regional forms, the Fakemon, their abilities, their exclusive moves and the Mega Evolutions are described on the [**wiki**](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki) (in French): types, stats, evolutions, spawns and moves of every Pokémon.
+The RLM regional forms, the Fakemon, their abilities, their exclusive moves and the Mega Evolutions are described on the [**wiki**](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki/Home-(EN)) (available in English and French): types, stats, evolutions, spawns and moves of every Pokémon.
 
 The pack also includes Pokédex entries for its Pokémon and a set of advancements dedicated to catching them.
 
