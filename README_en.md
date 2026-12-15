@@ -13,6 +13,7 @@
     <br/>
     <a href="https://antredesloutres.fr/pokemon/wiki/pokedex/"><strong>Explore the Pokédex »</strong></a>
     <br/><br/>
+    <a href="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki">Wiki</a> |
     <a href="https://modrinth.com/project/cobblemon-rlm">Download</a> |
     <a href="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/issues/new">Report a bug</a> |
     <a href="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/issues">Request a feature</a>
@@ -33,164 +34,20 @@ Created by **Antre des Loutres**, **Cobblemon RLM** expands [Cobblemon](https://
 
 ## Table of Contents
 
-- [The things added by this addon](#addon)
+- [The wiki](#wiki)
 - [Installation](#installation)
 - [Items, recipes and commands](#usage)
 - [Development](#development)
 - [Contact](#contact)
 - [Contributors and credits](#contributors)
 
-<a id="addon"></a>
+<a id="wiki"></a>
 
-## The things added by this addon
+## The wiki
 
-<details>
-  <summary>Explore the RLM regional forms</summary>
+The RLM regional forms, the Fakemon, their abilities, their exclusive moves and the Mega Evolutions are described on the [**wiki**](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki) (in French): types, stats, evolutions, spawns and moves of every Pokémon.
 
-### RLM Meganium — Grass / Steel
-
-A fierce guardian who reserves its loyalty for Trainers who earn its respect. Its family includes **RLM Chikorita** and **Bayleef**.
-
-Its **Verdant Bastion** ability punishes contact attacks and sets Spikes. Its **Florasteel Charge** move also sets Spikes while attacking.
-
-### RLM Blastoise — Water / Flying
-
-Its cannons act as thrusters that launch it into the air. **RLM Squirtle** and **Wartortle** already practise riding rising air currents.
-
-Its **Marine Vortex** ability summons rain and boosts its offensive stats. **High Propulsion** gives it a priority Flying-type attack.
-
-### RLM Empoleon — Water / Electric
-
-Usually calm, it unleashes torrents of electricity when angered. Its family includes **RLM Piplup** and **Prinplup**.
-
-### RLM Delphox — Fire / Fairy
-
-A mischievous forest magician who plays tricks on travellers while secretly guiding those who get lost. **RLM Fennekin** and **Braixen** share its affinity for magic.
-
-Its **Psycho-Prio** ability increases move priority while it has more than half its HP. **Mystic Exchange** turns stat changes to its advantage.
-
-### RLM Ampharos — Electric / Ghost
-
-The orb on its tail guides lost souls to the afterlife. **RLM Mareep** and **Flaaffy** also carry spectral energy in their wool.
-
-### RLM Probopass — Rock / Fairy
-
-A familiar sight on the beach, it enjoys relaxing alongside humans. **RLM Nosepass** shares its laid-back nature and dual typing.
-
-### RLM Spiritomb — Fire / Dark
-
-Wearing an Oni mask and inhabiting a Jizo statue, it wards off evil spirits. Its **Soul Release** ability retaliates based on the number of fainted allies.
-
-### RLM Luxray — Ice
-
-From snowy peaks, it watches over its pack of **RLM Shinx** and **Luxio**. Its **Frosty Slide** move strikes with +2 priority.
-
-### RLM Togekiss — Fairy / Dragon
-
-Scarred by human conflict, it struggles to contain a draconic rage. **RLM Togepi** and **Togetic** also draw on this ancient energy.
-
-Its **Dragonate** ability turns Normal-type moves into Dragon-type moves and boosts their power.
-
-### RLM Nincada, Ninjask and Shedinja
-
-- **Nincada — Bug / Water**: lives along riverbanks and can move across the water's surface.
-- **Ninjask — Water / Flying**: crosses lakes at incredible speed with its webbed legs.
-- **Shedinja — Water / Rock**: its shell merges with underwater coral and fossils. **Dullness Guard** protects it from neutral and super-effective attacks.
-
-### RLM Mawile — Poison / Fairy or Dragon / Fairy
-
-Two variants descended from **Smowile**: the **Poison** form channels a toxic aura, while the **Dragon** form develops a jaw capable of devastating attacks. Each has its own Mega Evolution.
-
-### RLM Sunflora — Three forms
-
-- **Sky — Grass / Flying**: claims to have been Rayquaza's teacher.
-- **Ocean — Grass / Water**: insists it defeated Kyogre in a duel.
-- **Volcano — Grass / Fire**: describes itself as Groudon's best friend.
-
-Their stories are as impressive as they are difficult to verify!
-
-### RLM Haxorus — Dragon / Poison
-
-Its blades are infused with deadly poison. Its family includes **RLM Axew** and **Fraxure**, both **Dragon / Normal**.
-
-Its **Venom Edge** ability boosts slicing moves and can poison their targets. **Dragon Axe** deals damage at the cost of lowering the user's Defense.
-
-</details>
-
-<details>
-  <summary>Explore the Fakemon</summary>
-
-| Pokémon | Type | Description |
-|---------|------|-------------|
-| **Flammiko** | Fire / Electric | Clumsy but friendly, it would do anything to protect its friends. Has a Mega Evolution. |
-| **Apheos** | Fairy / Flying | A small, ambitious Pokémon who dreams of becoming a guardian of the skies. Evolves into Aphelis at level 33. |
-| **Aphelis** | Fairy / Flying | A proud, protective guardian who defends Pokémon from poachers. |
-| **Rineshell** | Normal | Stubborn and brave, it waits for its metallic shell to develop. Evolves into Galama at level 26. |
-| **Galama** | Steel / Normal | A peaceful Pokémon whose natural helmet shelters smaller Pokémon. |
-| **Kotora** | Electric / Fairy | Available through commands; the pack defines no natural spawns for it. |
-| **Tinywone** | Bug | Meditates every day to become stronger. Evolves into Wamek at level 15. |
-| **Wamek** | Bug / Fighting | A fighter who keeps training after evolving. Has a Mega Evolution. |
-| **Smowile** | Fairy | A timid pre-evolution of Mawile who can evolve into its RLM variants. |
-
-Use these species names in commands, even if your game uses a different language.
-
-</details>
-
-<details>
-  <summary>View the exclusive abilities</summary>
-
-| Ability | Effect |
-|---------|--------|
-| **Dragonate** | Converts eligible Normal-type moves to Dragon and boosts their power by 20%. |
-| **Dullness Guard** | Blocks neutral and super-effective attacks; status moves are not blocked. |
-| **Marine Vortex** | Summons rain on entry. In rain, multiplies Attack and Special Attack by 1.5. |
-| **Mystiforce** | Doubles Special Attack. |
-| **Psycho-Prio** | Adds +1 to move priority while HP is above 50%. |
-| **Venom Armor** | Boosts Special Defense by 50% and has a 50% chance to poison attackers on contact. |
-| **Soul Release** | Once per battle, after taking an attack, damages the attacker for 10% of its maximum HP per fainted ally. |
-| **Verdant Bastion** | After taking a contact attack, damages the attacker for 1/8 of its maximum HP and sets a layer of Spikes on its side. |
-| **Venom Edge** | Boosts slicing moves by 50% and gives them a 20% chance to poison their target. |
-
-</details>
-
-<details>
-  <summary>View the exclusive moves</summary>
-
-| Move | Type | Feature |
-|------|------|---------|
-| **Florasteel Charge** | Grass | Physical attack that sets a layer of Spikes on the opposing side. |
-| **Electro Siphon** | Electric | Physical attack with 110 base power and 90% accuracy. |
-| **Frosty Slide** | Ice | Physical attack with 80 base power and +2 priority. |
-| **High Propulsion** | Flying | Physical attack with 90 base power, +1 priority and recoil damage. |
-| **Mystic Exchange** | Fairy | Steals the target's positive stat changes and transfers the user's negative stat changes to it. |
-| **Exploroc** | Rock | Explosive attack that makes the user faint and can set Stealth Rock on the opposing side. Added to Golem's move pool. |
-| **Dragon Axe** | Dragon | Slicing attack with 90 base power that lowers the user's Defense by one stage. |
-
-</details>
-
-<details>
-  <summary>Explore the RLM Mega Evolutions</summary>
-
-Mega Evolutions require [**Cobblemon: Mega Showdown**](https://modrinth.com/mod/cobblemon-mega-showdown). Regional forms and Fakemon remain available without it.
-
-| Pokémon | Type | Ability | Gem |
-|---------|------|---------|-----|
-| **Mega RLM Ampharos** | Electric / Fire | Shadow Tag | Ampharosite RLM |
-| **Mega Flammiko** | Fire / Electric | Simple | Flammikite |
-| **Mega RLM Mawile (Poison)** | Poison / Fairy | Venom Armor | Mawilite RLM (Poison) |
-| **Mega RLM Mawile (Dragon)** | Dragon / Fairy | Mystiforce | Mawilite RLM (Dragon) |
-| **Mega Wamek** | Bug / Dragon | Dragonate | Wamekite |
-
-</details>
-
-<details>
-  <summary>Pokédex and advancements</summary>
-
-The pack includes Pokédex entries for its Pokémon and forms, along with capture advancements covering your first RLM Pokémon, Fakemon, regional families, Sunflora forms and shiny Pokémon.
-
-Browse the Pokémon profiles in the [**Antre des Loutres Pokédex**](https://antredesloutres.fr/pokemon/wiki/pokedex/).
-
-</details>
+The pack also includes Pokédex entries for its Pokémon and a set of advancements dedicated to catching them.
 
 <p align="right"><a href="#readme-top">Back to top</a></p>
 
