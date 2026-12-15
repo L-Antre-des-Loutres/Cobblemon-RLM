@@ -85,7 +85,8 @@ BLOCS = {
 AUTRES_ATTAQUES = {"egg": "Par reproduction", "tm": "Par CT", "tutor": "Par maître des capacités", "legacy": "Héritées"}
 # Ce qu'une forme reprend de son espèce quand elle ne le précise pas, comme dans le jeu.
 HERITAGE = ["primaryType", "secondaryType", "baseStats", "abilities", "moves", "height", "weight", "evYield", "riding", "shoulderMountable"]
-# Formes dont le nom de page prend une précision : mawile-poison -> « Mysdibule RLM (Poison) ».
+# Formes dont le nom de page prend une précision : mawile-poison -> « Mysdibule (Poison) ».
+# Pas de « RLM » dans les noms : tout le wiki parle des formes RLM.
 FORMES = {"ciel": "Ciel", "ocean": "Océan", "volcan": "Volcan", "poison": "Poison", "dragon": "Dragon"}
 
 
@@ -161,9 +162,9 @@ class Pokemon:
         if fakemon:
             self.nom = self.nom_espece
         else:
-            # D'après l'entrée du Pokédex : haxorus-rlm a l'aspect poison mais reste « Tranchodon RLM ».
+            # D'après l'entrée du Pokédex : haxorus-rlm a l'aspect poison mais reste « Tranchodon ».
             forme = ident.partition("-")[2]
-            self.nom = f"{self.nom_espece} RLM" + (f" ({FORMES.get(forme, forme.capitalize())})" if forme != "rlm" else "")
+            self.nom = self.nom_espece + (f" ({FORMES.get(forme, forme.capitalize())})" if forme != "rlm" else "")
         self.lien = f"[[{self.nom}]]"
         self.avant = None  # Pokemon de la pré-évolution, ou nom affichable si elle n'est pas dans le mod
         self.megas = []
@@ -221,7 +222,7 @@ def pokemons(txt):
                 p.avant = trouver(tous, espece, aspects | p.aspects) or txt.get(
                     f"cobblemon.species.{espece}.name", espece.capitalize()
                 )
-    # Pré-évolutions déclarées seulement dans les évolutions (Minibule -> Mysdibule RLM...).
+    # Pré-évolutions déclarées seulement dans les évolutions (Minibule -> Mysdibule (Poison)...).
     for p in tous.values():
         for evo in p.forme.get("evolutions", []):
             suivant = trouver(tous, *aspects_de(evo["result"]))
@@ -544,7 +545,7 @@ def main(wiki):
     # « tous » suit l'ordre du Pokédex RLM.
     regionales = "".join(f"- {p.lien}\n" for p in tous.values() if not p.fakemon)
     inedits = "".join(f"- {p.lien}\n" for p in tous.values() if p.fakemon)
-    menu = f"[[Accueil|Home]]\n\n**Formes RLM**\n\n{regionales}\n**Fakemons**\n\n{inedits}\n**Combat**\n\n{combat}"
+    menu = f"[[Accueil|Home]]\n\n**Formes régionales**\n\n{regionales}\n**Fakemons**\n\n{inedits}\n**Combat**\n\n{combat}"
     pages["Home"], pages["_Sidebar"] = accueil, menu
     # Pied de page commun à tous les wikis de L'Antre des Loutres.
     pages["_Footer"] = (RACINE / "docs/footer.md").read_text(encoding="utf-8")
