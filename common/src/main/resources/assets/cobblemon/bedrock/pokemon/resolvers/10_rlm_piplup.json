@@ -19,7 +19,7 @@
         },
         {
             "aspects": [
-                "alpha_eyes"
+                "rlm", "alpha_eyes"
             ],
             "layers": [
                 {
