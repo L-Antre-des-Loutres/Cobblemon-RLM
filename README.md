@@ -13,6 +13,7 @@
     <br/>
     <a href="https://antredesloutres.fr/pokemon/wiki/pokedex/"><strong>Explorer le Pokédex »</strong></a>
     <br/><br/>
+    <a href="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki">Wiki</a> |
     <a href="https://modrinth.com/project/cobblemon-rlm">Télécharger</a> |
     <a href="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/issues/new">Signaler un bug</a> |
     <a href="https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/issues">Proposer une idée</a>
@@ -33,164 +34,20 @@ Créé par l'**Antre des Loutres**, **Cobblemon RLM** enrichit [Cobblemon](https
 
 ## Sommaire
 
-- [Les ajouts de l'addon](#addon)
+- [Le wiki](#wiki)
 - [Installation](#installation)
 - [Objets, recettes et commandes](#usage)
 - [Développement](#development)
 - [Contact](#contact)
 - [Contributeurs et crédits](#contributors)
 
-<a id="addon"></a>
+<a id="wiki"></a>
 
-## Les ajouts de l'addon
+## Le wiki
 
-<details>
-  <summary>Découvrir les formes régionales RLM</summary>
+Les formes régionales RLM, les Fakemons, leurs talents, leurs capacités exclusives et les Méga-Évolutions sont décrits sur le [**wiki**](https://github.com/L-Antre-des-Loutres/Cobblemon-RLM/wiki) : types, statistiques, évolutions, apparitions et attaques de chaque Pokémon.
 
-### Méganium RLM — Plante / Acier
-
-Gardien au tempérament féroce, il réserve sa loyauté aux Dresseurs qui ont gagné son respect. Sa famille comprend **Germignon** et **Macronium RLM**.
-
-Son talent **Rempart Floracier** punit les attaques de contact et pose des Picots. Sa capacité **Charge Floracier** permet également de poser des Picots en attaquant.
-
-### Tortank RLM — Eau / Vol
-
-Ses canons deviennent des propulseurs qui le projettent dans les airs. **Carapuce** et **Carabaffe RLM** apprennent déjà à maîtriser les courants ascendants.
-
-Son talent **Trombe Marine** invoque la pluie et renforce ses statistiques offensives. **Haute Propulsion** lui offre une attaque Vol prioritaire.
-
-### Pingoléon RLM — Eau / Électrik
-
-Habituellement calme, il déchaîne des torrents d'électricité lorsqu'il se met en colère. Il est accompagné de **Tiplouf** et **Prinplouf RLM**.
-
-### Goupelin RLM — Feu / Fée
-
-Magicien malicieux des bois, il joue des tours aux voyageurs tout en guidant les égarés. **Feunnec** et **Roussil RLM** partagent son affinité pour la magie.
-
-Son talent **Psycho-Prio** augmente sa priorité lorsqu'il possède plus de la moitié de ses PV. **Échange Psychomagique** lui permet de retourner les changements de statistiques à son avantage.
-
-### Pharamp RLM — Électrik / Spectre
-
-L'orbe de sa queue guide les âmes égarées vers l'au-delà. **Wattouat** et **Lainergie RLM** arborent eux aussi un pelage chargé d'énergie spectrale.
-
-### Tarinorme RLM — Roche / Fée
-
-Véritable habitué des plages, il aime se prélasser aux côtés des humains. **Tarinor RLM** partage son caractère décontracté et son double type.
-
-### Spiritomb RLM — Feu / Ténèbres
-
-Installé dans une statue Jizo et portant un masque d'Oni, il repousse les mauvais esprits. Son talent **Relâchement des Âmes** riposte en fonction du nombre d'alliés KO.
-
-### Luxray RLM — Glace
-
-Depuis les sommets enneigés, il veille sur les **Lixy** et **Luxio RLM** de sa meute. Sa capacité **Glissade Givrée** frappe avec une priorité de +2.
-
-### Togekiss RLM — Fée / Dragon
-
-Marqué par les conflits humains, il lutte contre une rage draconique. **Togepi** et **Togetic RLM** puisent eux aussi dans cette énergie ancestrale.
-
-Son talent **Dragonate** transforme ses capacités Normal en capacités Dragon et augmente leur puissance.
-
-### Ningale, Ninjask et Munja RLM
-
-- **Ningale — Insecte / Eau** : vit près des berges et se déplace à la surface de l'eau.
-- **Ninjask — Eau / Vol** : traverse les lacs à une vitesse fulgurante grâce à ses pattes palmées.
-- **Munja — Eau / Roche** : sa carapace se mêle aux coraux et aux fossiles sous-marins. **Garde Émoussée** le protège des attaques neutres ou super efficaces.
-
-### Mysdibule RLM — Poison / Fée ou Dragon / Fée
-
-Deux variantes issues de **Minibule** : la forme **Poison** canalise une aura toxique, tandis que la forme **Dragon** développe une mâchoire capable de déchaîner des attaques dévastatrices. Chacune possède sa propre Méga-Évolution.
-
-### Héliatronc RLM — Trois formes
-
-- **Ciel — Plante / Vol** : prétend avoir été le maître de Rayquaza.
-- **Océan — Plante / Eau** : affirme avoir vaincu Kyogre en duel.
-- **Volcan — Plante / Feu** : se présente comme le meilleur ami de Groudon.
-
-Leurs récits restent aussi impressionnants que difficiles à vérifier !
-
-### Tranchodon RLM — Dragon / Poison
-
-Ses lames sont imprégnées d'un poison mortel. Sa famille comprend **Coupenotte** et **Incisache RLM**, de type **Dragon / Normal**.
-
-Son talent **Venincisif** renforce les attaques tranchantes et peut empoisonner leur cible. Sa capacité **Hache Draconique** inflige des dégâts en échange d'une baisse de Défense.
-
-</details>
-
-<details>
-  <summary>Découvrir les Fakemons</summary>
-
-| Pokémon | Type | Présentation |
-|---------|------|--------------|
-| **Flammiko** | Feu / Électrik | Maladroit mais amical, il ferait tout pour protéger ses amis. Possède une Méga-Évolution. |
-| **Apheos** | Fée / Vol | Un petit Pokémon ambitieux qui rêve de devenir un gardien des cieux. Évolue en Aphelis au niveau 33. |
-| **Aphelis** | Fée / Vol | Un gardien fier et protecteur qui défend les Pokémon contre les braconniers. |
-| **Rhinécaille** (`rineshell`) | Normal | Têtu et courageux, il attend que sa carapace métallique se développe. Évolue en Galama au niveau 26. |
-| **Galama** | Acier / Normal | Un Pokémon paisible dont le casque naturel offre un abri aux plus petits. |
-| **Kotora** | Électrik / Fée | Disponible par commande ; aucune apparition naturelle n'est définie dans le pack. |
-| **Ptimek** (`tinywone`) | Insecte | Médite chaque jour pour devenir plus fort. Évolue en Guerriek au niveau 15. |
-| **Guerriek** (`wamek`) | Insecte / Combat | Un combattant qui continue de s'entraîner après son évolution. Possède une Méga-Évolution. |
-| **Minibule** (`smowile`) | Fée | Une pré-évolution timide de Mysdibule, capable d'évoluer vers ses variantes RLM. |
-
-Les identifiants entre parenthèses sont les noms à utiliser dans les commandes.
-
-</details>
-
-<details>
-  <summary>Consulter les talents exclusifs</summary>
-
-| Talent | Effet |
-|--------|-------|
-| **Dragonate** | Transforme les capacités Normal compatibles en type Dragon et augmente leur puissance de 20 %. |
-| **Garde Émoussée** | Bloque les attaques neutres ou super efficaces ; les capacités de statut ne sont pas bloquées. |
-| **Trombe Marine** | Invoque la pluie à l'entrée en combat. Sous la pluie, l'Attaque et l'Attaque Spéciale sont multipliées par 1,5. |
-| **Mystiforce** | Double l'Attaque Spéciale. |
-| **Psycho-Prio** | Ajoute +1 à la priorité des capacités tant que les PV dépassent 50 %. |
-| **Armure Venimeuse** | Augmente la Défense Spéciale de 50 % et donne 50 % de chances d'empoisonner l'attaquant au contact. |
-| **Relâchement des Âmes** | Une fois par combat, après une attaque subie, inflige à l'attaquant 10 % de ses PV max par allié KO. |
-| **Rempart Floracier** | Après une attaque de contact subie, retire 1/8 des PV max de l'attaquant et pose une rangée de Picots de son côté. |
-| **Venincisif** | Renforce les attaques tranchantes de 50 % et leur donne 20 % de chances d'empoisonner la cible. |
-
-</details>
-
-<details>
-  <summary>Consulter les capacités exclusives</summary>
-
-| Capacité | Type | Caractéristique |
-|----------|------|-----------------|
-| **Charge Floracier** | Plante | Attaque physique qui pose une rangée de Picots du côté adverse. |
-| **Électro-Siphon** | Électrik | Attaque physique de puissance 110 et de précision 90 %. |
-| **Glissade Givrée** | Glace | Attaque physique de puissance 80 et de priorité +2. |
-| **Haute Propulsion** | Vol | Attaque physique de puissance 90, de priorité +1, avec des dégâts de recul. |
-| **Échange Psychomagique** | Fée | Vole les augmentations de statistiques de la cible et lui transfère les baisses du lanceur. |
-| **Exploroc** | Roche | Attaque explosive qui met le lanceur KO et peut poser les Pièges de Roc du côté adverse. Ajoutée au répertoire de Grolem. |
-| **Hache Draconique** | Dragon | Attaque tranchante de puissance 90 qui baisse la Défense du lanceur d'un niveau. |
-
-</details>
-
-<details>
-  <summary>Découvrir les Méga-Évolutions RLM</summary>
-
-Les Méga-Évolutions nécessitent [**Cobblemon: Mega Showdown**](https://modrinth.com/mod/cobblemon-mega-showdown). Les formes régionales et les Fakemons restent utilisables sans lui.
-
-| Pokémon | Type | Talent | Gemme |
-|---------|------|--------|-------|
-| **Méga-Pharamp RLM** | Électrik / Feu | Marque Ombre | Pharampite RLM |
-| **Méga-Flammiko** | Feu / Électrik | Simple | Flammikite |
-| **Méga-Mysdibule RLM (Poison)** | Poison / Fée | Armure Venimeuse | Mysdibulite RLM (Poison) |
-| **Méga-Mysdibule RLM (Dragon)** | Dragon / Fée | Mystiforce | Mysdibulite RLM (Dragon) |
-| **Méga-Guerriek** | Insecte / Dragon | Dragonate | Guerriekite |
-
-</details>
-
-<details>
-  <summary>Pokédex et succès</summary>
-
-Le pack comprend des entrées de Pokédex pour ses Pokémon et leurs formes, ainsi qu'une progression de succès consacrée aux captures : premiers Pokémon RLM, Fakemons, familles régionales, formes d'Héliatronc et Pokémon chromatiques.
-
-Retrouvez les fiches des Pokémon dans le [**Pokédex de l'Antre des Loutres**](https://antredesloutres.fr/pokemon/wiki/pokedex/).
-
-</details>
+Le pack comprend aussi des entrées de Pokédex pour ses Pokémon et une progression de succès consacrée aux captures.
 
 <p align="right"><a href="#readme-top">Retour en haut</a></p>
 

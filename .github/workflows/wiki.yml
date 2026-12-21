@@ -1,0 +1,38 @@
+name: Wiki
+
+on:
+  push:
+    branches: [develop]
+    paths:
+      - "common/src/main/resources/data/**"
+      - "common/src/main/resources/assets/*/lang/**"
+      - "docs/**"
+      - "media/wiki/**"
+      - ".github/wiki.py"
+      - ".github/workflows/wiki.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: wiki
+
+jobs:
+  wiki:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository }}.wiki
+          path: wiki
+      - run: python3 .github/wiki.py wiki
+      - name: Publier
+        working-directory: wiki
+        run: |
+          git add -A
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Mise à jour depuis ${GITHUB_SHA::7}"
+          git push
